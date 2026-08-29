@@ -1,0 +1,38 @@
+# Raw and processed medical imaging data
+data/raw/
+data/processed/
+*.mat
+*.zip
+
+# Trained model files
+*.keras
+*.h5
+*.weights.h5
+
+# Patient-level / per-image prediction files
+*patient_id*
+*predictions.csv
+*misclassified*.csv
+*high_confidence_errors.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
